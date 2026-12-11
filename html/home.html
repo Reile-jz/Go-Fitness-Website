@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GO FITNESS</title>
+
+  <!-- Google Fonts ("Anton" for display headings, "Inter" for body copy) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Unified stylesheet covering Navbar, Home, About, Services, Inquire, and Footer -->
+  <link rel="stylesheet" href="../css/Style.css" />
+</head>
+<body>
+
+  <!-- ========================================================================
+       1. STICKY HEADER & PRIMARY NAVIGATION BAR
+       - Displays the GO FITNESS brand logo on the left, section links
+         (#home, #about, #services) in the center, and the Inquire CTA (#inquire)
+         on the right.
+       - On mobile (<768px), .menu-toggle opens/closes #nav-menu via script.js.
+  ========================================================================= -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <!-- id="brand-logo" is targeted by script.js to highlight Home when clicked -->
+      <a id="brand-logo" href="#home" class="brand">
+        <span class="logo-circle">GO</span>
+        <span class="logo-text">FITNESS</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Toggle navigation menu"
+      >
+        ☰
+      </button>
+
+      <div id="nav-menu" class="nav-collapse">
+        <!-- Navbar links have id attributes so script.js can target them with getElementById -->
+        <ul class="nav-links">
+          <li><a id="nav-home" href="#home" class="nav-link active">Home</a></li>
+          <li><a id="nav-about" href="#about" class="nav-link">About</a></li>
+          <li><a id="nav-services" href="#services" class="nav-link">Services</a></li>
+          <li><a id="nav-location" href="#location" class="nav-link">Location</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a id="nav-inquire" href="#inquire" class="nav-link nav-cta">Inquire</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- ========================================================================
+       2. HOME SECTION (id="home")
+       - Top hero banner with a looping background video (../video/gym.mp4.mp4),
+         the "#BEYOURBEST with GoFitness" headline, action buttons pointing to
+         #inquire and #about, and a scroll indicator pointing to #members.
+       - Followed immediately by the "MEET OUR MEMBERS" showcase grid, whose
+         bottom buttons point to #inquire and #services.
+  ========================================================================= -->
+  <section id="home" class="hero">
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="../video/gym.mp4.mp4" type="video/mp4" />
+    </video>
+
+    <div class="hero-content">
+      <h1>
+        #BEYOURBEST <br />
+        <span>with GoFitness</span>
+      </h1>
+
+      <p>Stronger. Healthier. Better.</p>
+
+      <div class="hero-btns">
+        <a href="#inquire" class="btn-primary">Become a Member Today</a>
+        <a href="#about" class="btn-secondary">About Us</a>
+      </div>
+
+      <a href="#members" class="scroll-down">
+        <p>SCROLL</p>
+        <span>⌄</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Member Showcase Grid (part of Home, scrolled to via #members) -->
+  <section class="members" id="members">
+    <h2>MEET OUR <span> MEMBERS</span></h2>
+    <p>Real people. Real progress. Real results.</p>
+
+    <div class="member-container">
+      <div class="member-card">
+        <img src="../images/member1.jpg" alt="Member" />
+        <h3>Lander Francisco</h3>
+        <span>Strength Training</span>
+      </div>
+
+      <div class="member-card">
+        <img src="../images/member2.jpg" alt="Member" />
+        <h3>Mariane Cabal</h3>
+        <span>Cardio Fitness</span>
+      </div>
+
+      <div class="member-card">
+        <img src="../images/member3.jpg" alt="Member" />
+        <h3>Jade Yabes</h3>
+        <span>Weight Training</span>
+      </div>
+
+      <div class="member-card">
+        <img src="../images/member4.jpg" alt="Member" />
+        <h3>Rommel Brioso</h3>
+        <span>Muscle Building</span>
+      </div>
+
+      <div class="member-card">
+        <img src="../images/member5.jpg" alt="Member" />
+        <h3>Xian Aller</h3>
+        <span>Weight Training</span>
+      </div>
+
+      <div class="member-card">
+        <img src="../images/member6.jpg" alt="Member" />
+        <h3>Alfred Dizon</h3>
+        <span>Strength Training</span>
+      </div>
+
+      <div class="members-btns">
+        <a href="#inquire" class="btn1">Join the Fitness Movement</a>
+        <a href="#services" class="btn2">View Services</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================================================
+       3. ABOUT SECTION (id="about")
+       - Reached from the navbar "About" link or Hero "About Us" button.
+       - Displays the .about-hero brand story followed by .equipment-section,
+         which pairs each gym standard pillar (01 SECURITY, 02 QUALITY,
+         03 MODERN) with its corresponding facility image in ../images/.
+  ========================================================================= -->
+  <section id="about">
+    <div class="about-hero">
+      <div class="about-hero-container">
+        <p class="about-eyebrow">GROWING STRONGER TOGETHER</p>
+        <h1 class="about-title">
+          More Than Just a <span class="highlight-red">Gym</span>
+        </h1>
+        <p class="about-description">
+          GO FITNESS brings modern fitness and everyday wellness together through quality equipment, contemporary training facilities, and a technology-powered gym experience. Whether you're starting your fitness journey or pushing beyond your limits, GO FITNESS gives you the space, tools, and community to become a stronger version of yourself.
+        </p>
+      </div>
+    </div>
+
+    <div class="equipment-section" aria-labelledby="equipment-heading">
+      <div class="equipment-container">
+        <header class="section-intro">
+          <p class="section-eyebrow">OUR STANDARD</p>
+          <h2 id="equipment-heading" class="section-title">
+            Built Around <span class="highlight-red">Your Training</span>
+          </h2>
+        </header>
+
+        <div class="standard-rows">
+          <!-- Pillar 01: Security -->
+          <article class="standard-row">
+            <div class="pillar-card">
+              <div class="pillar-header">
+                <span class="pillar-index">01</span>
+                <h3 class="pillar-title">SECURITY</h3>
+              </div>
+              <p class="pillar-copy">
+                GO FITNESS value our members. We use turn-style in entering the gym premises.
+              </p>
+            </div>
+
+            <figure class="showcase-card">
+              <img src="../images/120017.jpg" alt="Turnstile member entry system at GO FITNESS" />
+              <figcaption class="card-badge">
+                <span>01</span> SECURITY
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- Pillar 02: Quality -->
+          <article class="standard-row">
+            <div class="pillar-card">
+              <div class="pillar-header">
+                <span class="pillar-index">02</span>
+                <h3 class="pillar-title">QUALITY</h3>
+              </div>
+              <p class="pillar-copy">
+                We invest in quality equipments to support everyone.
+              </p>
+            </div>
+
+            <figure class="showcase-card">
+              <img src="../images/120018.jpg" alt="Dumbbells and kettlebells rack at GO FITNESS" />
+              <figcaption class="card-badge">
+                <span>02</span> QUALITY
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- Pillar 03: Modern -->
+          <article class="standard-row">
+            <div class="pillar-card">
+              <div class="pillar-header">
+                <span class="pillar-index">03</span>
+                <h3 class="pillar-title">MODERN</h3>
+              </div>
+              <p class="pillar-copy">
+                Modernize equipments will welcome you upon entering the premises
+              </p>
+            </div>
+
+            <figure class="showcase-card">
+              <img src="../images/120021.jpg" alt="Modern indoor cycling bikes at GO FITNESS" />
+              <figcaption class="card-badge">
+                <span>03</span> MODERN
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================================================
+       4. SERVICES SECTION (id="services")
+       - Reached from the navbar "Services" link or "View Services" button.
+       - Displays the Regular / Pro tier toggle buttons (.tab-btn) controlled by
+         script.js, which switches between #regular and #pro plan cards.
+       - Every plan card's CTA button points down to #inquire.
+  ========================================================================= -->
+  <section class="members" id="services">
+    <h1>CHOOSE YOUR <span> GOFitness Plan</span></h1>
+    <p>Realistic. Affordable. Sustainable.</p>
+
+    <div class="tier-container">
+      <div class="tier-switch">
+        <button type="button" class="tab-btn active">Regular</button>
+        <button type="button" class="tab-btn">Pro</button>
+      </div>
+    </div>
+    <p id="tierSubtitle" class="tierSubtitle">Access to all standard gym facilities and equipment.</p>
+
+    <!-- Regular Tier Plans (visible by default) -->
+    <div id="regular" class="plan-container">
+      <div class="member-card">
+        <h3 class="priceTitle">Day Pass</h3>
+        <p><span class="price">₱249</span>/day</p>
+        <hr /><br />
+        <p>-Single Day Access</p>
+        <p>-Test the Waters and Workout</p>
+        <a href="#inquire" class="nav-link nav-cta">Try it!</a>
+      </div>
+
+      <div class="member-card">
+        <h3 class="priceTitle">1 Month (Upfront)</h3>
+        <p><span class="price">₱799</span>/month</p>
+        <hr /><br />
+        <p>-One time Payment</p>
+        <p>-No lock in Contract</p>
+        <a href="#inquire" class="nav-link nav-cta">Join Now</a>
+      </div>
+
+      <div class="member-card">
+        <h3 class="priceTitle">1 Month (AutoDebit)</h3>
+        <p><span class="price">₱699</span>/month</p>
+        <hr /><br />
+        <p>-Monthly Billing</p>
+        <p>-Cancel or Pause Anytime</p>
+        <a href="#inquire" class="nav-link nav-cta">Join Now</a>
+      </div>
+
+      <div class="member-card">
+        <h3 class="priceTitle">3 Months</h3>
+        <p><span class="price">₱599</span>/month</p>
+        <hr /><br />
+        <p>-Total: ₱1797</p>
+        <p>-Good Value and Flexibility</p>
+        <a href="#inquire" class="nav-link nav-cta">Join Now</a>
+      </div>
+
+      <div class="member-card">
+        <h3 class="priceTitle">6 Months</h3>
+        <p><span class="price">₱549</span>/month</p>
+        <hr /><br />
+        <p>-Total: ₱3294</p>
+        <p>-Popular Mid-term Option</p>
+        <a href="#inquire" class="nav-link nav-cta">Join Now</a>
+      </div>
+
+      <div class="member-card">
+        <h3 class="priceTitle">12 Months</h3>
+        <p><span class="price">₱499</span>/month</p>
+        <hr /><br />
+        <p>-Total: ₱5988</p>
+        <p>-Most Affordable Annual Plan</p>
+        <a href="#inquire" class="nav-link nav-cta">Join Now</a>
+      </div>
+    </div>
+
+    <!-- Pro Tier Plans (hidden until "Pro" tab is clicked in script.js) -->
+    <div id="pro" class="plan-container" style="display: none;">
+      <div class="member-card">
+        <h3 class="priceTitle">Day Pass</h3>
+        <p><span class="price">₱349</span>/day</p>
+        <hr /><br />
+        <p>-Single Day Access</p>
+        <p>-Test the Waters and Workout</p>
+        <a href="#inquire" class="nav-link nav-cta">Try it!</a>
+      </div>
+
+      <div class="member-card">
+        <h3 class="priceTitle">1 Month (Upfront)</h3>
+        <p><span class="price">₱899</span>/month</p>
+        <hr /><br />
+        <p>-One time Payment</p>
+        <p>-No lock in Contract</p>
+        <a href="#inquire" class="nav-link nav-cta">Join Now</a>
+      </div>
+
+      <div class="member-card">
+        <h3 class="priceTitle">1 Month (AutoDebit)</h3>
+        <p><span class="price">₱799</span>/month</p>
+        <hr /><br />
+        <p>-Monthly Billing</p>
+        <p>-Cancel or Pause Anytime</p>
+        <a href="#inquire" class="nav-link nav-cta">Join Now</a>
+      </div>
+
+      <div class="member-card">
+        <h3 class="priceTitle">3 Months</h3>
+        <p><span class="price">₱699</span>/month</p>
+        <hr /><br />
+        <p>-: ₱2097</p>
+        <p>-Good Value and Flexibility</p>
+        <a href="#inquire" class="nav-link nav-cta">Join Now</a>
+      </div>
+
+      <div class="member-card">
+        <h3 class="priceTitle">6 Months</h3>
+        <p><span class="price">₱649</span>/month</p>
+        <hr /><br />
+        <p>-Total: ₱3894</p>
+        <p>-Popular Mid-term Option</p>
+        <a href="#inquire" class="nav-link nav-cta">Join Now</a>
+      </div>
+
+      <div class="member-card">
+        <h3 class="priceTitle">12 Months</h3>
+        <p><span class="price">₱599</span>/month</p>
+        <hr /><br />
+        <p>-Total: ₱7188</p>
+        <p>-Best Pro plan for Value</p>
+        <a href="#inquire" class="nav-link nav-cta">Join Now</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================================================
+       4B. LOCATION SECTION (id="location")
+       - Reached from the navbar "Location" link.
+       - Displays the gym's Quezon City address, operating hours, a Google Maps
+         button, and an embedded interactive Google Map iframe.
+  ========================================================================= -->
+  <section class="location-section" id="location">
+    <div class="location-header">
+      <h2>FIND OUR <span>GYM</span></h2>
+      <p>Visit us and start your fitness journey today.</p>
+    </div>
+
+    <div class="location-container">
+      <div class="location-info">
+        <div class="info-block">
+          <h3>ADDRESS</h3>
+          <p>2nd Floor, 753 Quirino Hwy, San Bartolome, Quezon City, 1116 Metro Manila</p>
+        </div>
+
+        <div class="info-block">
+          <h3>OPERATING HOURS</h3>
+          <p>Monday – Saturday: 6:00 AM – 10:00 PM</p>
+          <p>Sunday: 8:00 AM – 8:00 PM</p>
+        </div>
+
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=2nd%20Floor%2C%20753%20Quirino%20Hwy%2C%20San%20Bartolome%2C%20Quezon%20City%2C%201116%20Metro%20Manila"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary location-btn"
+        >
+          Open in Google Maps
+        </a>
+      </div>
+
+      <div class="map-wrapper">
+        <iframe
+          title="Go Fitness Location Map - 2nd Floor, 753 Quirino Hwy, San Bartolome, Quezon City"
+          src="https://maps.google.com/maps?q=2nd%20Floor%2C%20753%20Quirino%20Hwy%2C%20San%20Bartolome%2C%20Quezon%20City%2C%201116%20Metro%20Manila&t=&z=17&ie=UTF8&iwloc=&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================================================
+       5. INQUIRE SECTION (id="inquire")
+       - Reached from the navbar "Inquire" button, Hero/Members CTAs, or any
+         Services plan card button.
+       - Left side (.intro-card) displays the "Connect With Us" image card.
+       - Right side (.form-card) renders #inquiryForm; submitting it triggers
+         script.js to show a confirmation inside #formStatus without reloading.
+  ========================================================================= -->
+  <section id="inquire" class="inquiry-section">
+    <main class="inquiry-container">
+
+      <!-- LEFT SIDE: IMAGE AND INTRODUCTION -->
+      <section class="intro-card">
+        <div class="intro-content">
+          <h1>Connect With Us</h1>
+          <p>
+            We're here to help you on your fitness journey
+            or explore partnership opportunities.
+          </p>
+        </div>
+      </section>
+
+      <!-- RIGHT SIDE: INQUIRY FORM -->
+      <section class="form-card">
+        <h2>Send an Inquiry</h2>
+
+        <form id="inquiryForm" action="#" method="POST">
+          <div class="form-grid">
+
+            <!-- FIRST NAME -->
+            <div class="form-group">
+              <label for="firstName">
+                First Name <span>*</span>
+              </label>
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                placeholder="Juan"
+                required
+              />
+            </div>
+
+            <!-- LAST NAME -->
+            <div class="form-group">
+              <label for="lastName">
+                Last Name <span>*</span>
+              </label>
+              <input
+                type="text"
+                id="lastName"
+                name="lastName"
+                placeholder="dela Cruz"
+                required
+              />
+            </div>
+
+            <!-- EMAIL -->
+            <div class="form-group">
+              <label for="email">
+                Email Address <span>*</span>
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="juan@example.com"
+                required
+              />
+            </div>
+
+            <!-- MOBILE NUMBER -->
+            <div class="form-group">
+              <label for="mobile">
+                Mobile Number
+                <small>(Optional)</small>
+              </label>
+              <input
+                type="tel"
+                id="mobile"
+                name="mobile"
+                placeholder="09XX XXX XXXX"
+              />
+            </div>
+
+            <!-- TOPIC -->
+            <div class="form-group full-width">
+              <label for="topic">
+                Topic / Reason <span>*</span>
+              </label>
+
+              <select id="topic" name="topic" required>
+                <option value="" disabled selected>
+                  Select topic...
+                </option>
+                <option value="membership">
+                  Membership Inquiry
+                </option>
+                <option value="rates">
+                  Gym Rates and Packages
+                </option>
+                <option value="personal-training">
+                  Personal Training
+                </option>
+                <option value="facilities">
+                  Facilities and Equipment
+                </option>
+                <option value="partnership">
+                  Partnership / Business Inquiry
+                </option>
+                <option value="feedback">
+                  Feedback or Concern
+                </option>
+                <option value="other">
+                  Other
+                </option>
+              </select>
+            </div>
+
+            <!-- LOCATION -->
+            <div class="form-group full-width">
+              <label for="location">
+                Preferred GoFitness Location <span>*</span>
+              </label>
+
+              <select id="location" name="location" required>
+                <option value="" disabled selected>
+                  Select location...
+                </option>
+                <option value="quezon-city">
+                  Quezon City
+                </option>
+                <option value="manila">
+                  Manila
+                </option>
+                <option value="makati">
+                  Makati
+                </option>
+                <option value="other">
+                  Other / Not sure yet
+                </option>
+              </select>
+            </div>
+
+            <!-- MESSAGE -->
+            <div class="form-group full-width">
+              <label for="message">
+                Message <span>*</span>
+              </label>
+
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Your question or feedback..."
+                required
+              ></textarea>
+            </div>
+
+          </div>
+
+          <!-- PRIVACY POLICY -->
+          <div class="consent">
+            <input
+              type="checkbox"
+              id="consent"
+              name="consent"
+              required
+            />
+
+            <label for="consent">
+              I agree to be contacted regarding my inquiry
+              and acknowledge the
+              <a href="privacy-policy.html">Privacy Policy</a>.
+              <span>*</span>
+            </label>
+          </div>
+
+          <!-- SUBMIT BUTTON -->
+          <button type="submit" class="submit-btn">
+            Send Message
+          </button>
+
+          <!-- Confirmation message container populated by script.js on submit -->
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+
+          <p class="form-note">
+            We'll use your information only to respond to your inquiry.
+          </p>
+        </form>
+      </section>
+
+    </main>
+  </section>
+
+
+  <!-- ========================================================================
+       6. SITE FOOTER
+       - Displays the copyright notice and quick-jump links back to each
+         main section (#home, #about, #services, #inquire).
+  ========================================================================= -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>&copy; 2026 GO FITNESS. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#location">Location</a>
+        <a href="#inquire">Inquire</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Unified JavaScript handling Navbar toggle, Services tabs, and Inquiry form -->
+  <script src="../js/script.js"></script>
+</body>
+</html>
