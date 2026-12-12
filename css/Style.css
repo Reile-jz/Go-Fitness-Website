@@ -1279,3 +1279,213 @@ section[id] {
     padding: 27px 20px;
   }
 }
+
+
+/* ============================================================================
+   9. TABLET SUPPORT (<=1024px) — ADDED FOR RESPONSIVENESS ONLY
+   - Nothing above this line was changed; these rules only apply at tablet
+     widths and below, so the desktop layout is untouched.
+   - Tightens the nav gap, trims section padding, and stops fixed-width cards
+     from being wider than their column.
+============================================================================ */
+@media (max-width: 1024px) {
+  /* 4 nav links + Inquire CTA keep fitting on one row on tablet */
+  .nav-links {
+    gap: 2rem;
+  }
+
+  /* Sections keep their side padding proportional instead of 10% of a wide screen */
+  .members,
+  .location-section {
+    padding: 80px 6%;
+  }
+
+  /* Member cards never exceed the available column width */
+  .member-card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+
+/* ============================================================================
+   10. MOBILE SUPPORT (<=600px) — ADDED FOR RESPONSIVENESS ONLY
+   - Fixes phone-width overflow: hero headline/buttons, fixed 350px member
+     cards and 280px plan cards, oversized section padding, and the footer
+     link row.
+============================================================================ */
+@media (max-width: 600px) {
+  /* Hero grows with its content instead of clipping inside a fixed 90vh box */
+  .hero {
+    height: auto;
+    min-height: 90vh;
+    padding: 3.5rem 1.15rem 5rem;
+  }
+
+  /* 6rem headline would overflow a phone; scale it with the viewport */
+  .hero-content h1 {
+    font-size: clamp(2rem, 10.5vw, 3.2rem);
+    letter-spacing: 2px;
+  }
+
+  .hero-content h1 span {
+    letter-spacing: 2px;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+    letter-spacing: 2px;
+    margin: 14px 0 26px;
+  }
+
+  /* Stack the hero CTAs so both buttons stay tappable at full width */
+  .hero-btns {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn1,
+  .btn2 {
+    padding: 14px 18px;
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  /* Section padding halved for phones */
+  .members,
+  .location-section {
+    padding: 60px 1.15rem;
+  }
+
+  /* 3rem headings scale down so they wrap instead of overflowing */
+  .members h1,
+  .members h2,
+  .location-header h2 {
+    font-size: clamp(1.55rem, 7vw, 2rem);
+    letter-spacing: 1px;
+  }
+
+  .members h1 span,
+  .members h2 span,
+  .location-header h2 span {
+    letter-spacing: 1px;
+  }
+
+  .members p,
+  .location-header p {
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+  }
+
+  .members p {
+    margin-bottom: 32px;
+  }
+
+  .member-container,
+  .plan-container {
+    gap: 24px;
+  }
+
+  /* Fixed 350px / 280px cards become fluid and centered */
+  .member-card,
+  .plan-container .member-card {
+    width: 100%;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  .member-card img {
+    height: 240px;
+  }
+
+  /* Members CTA row stacks under the cards instead of sitting beside them */
+  .members-btns {
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 0;
+  }
+
+  .about-hero {
+    padding: 3.25rem 1.15rem 3rem;
+  }
+
+  .equipment-section {
+    padding: 3.5rem 1.15rem 4rem;
+  }
+
+  .standard-rows {
+    gap: 2.5rem;
+  }
+
+  .pillar-card {
+    padding: 1.35rem 1.15rem;
+  }
+
+  .pillar-title {
+    font-size: 1.05rem;
+  }
+
+  .pillar-copy {
+    font-size: 0.98rem;
+  }
+
+  .location-container {
+    gap: 24px;
+  }
+
+  .location-info {
+    padding: 1.5rem;
+    gap: 1.25rem;
+  }
+
+  .info-block h3 {
+    font-size: 1.1rem;
+  }
+
+  /* Full-width map button so it is easy to tap */
+  .location-btn {
+    width: 100%;
+  }
+
+  .map-wrapper,
+  .map-wrapper iframe {
+    min-height: 240px;
+  }
+
+  /* Footer links wrap onto two rows instead of overflowing */
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem 1rem;
+  }
+
+  /* 16px form text stops iOS Safari from zooming in on focus */
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    font-size: 16px;
+  }
+}
+
+
+/* ============================================================================
+   11. SMALL PHONE SUPPORT (<=380px) — ADDED FOR RESPONSIVENESS ONLY
+   - Final pass for narrow phones (320-380px): smaller headline, shorter card
+     photos, and tighter plan-card spacing.
+============================================================================ */
+@media (max-width: 380px) {
+  .hero-content h1 {
+    font-size: 1.85rem;
+  }
+
+  .member-card img {
+    height: 200px;
+  }
+
+  .plan-container {
+    gap: 18px;
+  }
+}
